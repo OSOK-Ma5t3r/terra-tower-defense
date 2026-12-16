@@ -27,7 +27,8 @@
         "sevenseg": "*",
         "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
         "radio-broadcast": "*",
-        "browser-events": "*"
+        "browser-events": "*",
+        "multiplayer": "*"
     },
     "files": [
         "main.blocks",
