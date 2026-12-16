@@ -5,7 +5,7 @@
         "displayName": "myImage"
     },
     "song1": {
-        "data": "00780004080200",
+        "data": "0078000408020100001c00010a006400f4016400000400000000000000000000000000050000040600040008000127",
         "mimeType": "application/mkcd-song",
         "displayName": "mySong",
         "namespace": "mySongs."
