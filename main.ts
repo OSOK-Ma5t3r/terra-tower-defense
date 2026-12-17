@@ -95,9 +95,24 @@ function Main_Menu () {
         f f f f f f f f f f f f f f f 
         `)
     miniMenu.setStyleProperty(mainMenu, miniMenu.StyleKind.All, miniMenu.StyleProperty.Background, 16)
-    mainMenuStart = fancyText.create("Start", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
-    mainMenuStart.setPosition(62, 27)
+    mainMenuTitle = fancyText.create("Terra Tower Defense", 0, 7, fancyText.geometric_sans_7)
+    mainMenuTitle2 = fancyText.create("Terra Tower Defense", 0, 14, fancyText.geometric_sans_6)
+    mainMenuTitle.setPosition(81, 16)
+    mainMenuTitle2.setPosition(81, 16)
+    fancyText.animateAtSpeed(mainMenuTitle, fancyText.TextSpeed.Normal, fancyText.AnimationPlayMode.InBackground)
+    fancyText.setAnimationSound(mainMenuTitle, music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear))
+    fancyText.animateAtSpeed(mainMenuTitle2, fancyText.TextSpeed.Normal, fancyText.AnimationPlayMode.InBackground)
+    fancyText.setAnimationSound(mainMenuTitle2, music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear))
+    timer.after(2000, function () {
+        mainMenuStart = fancyText.create("Start", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
+        mainMenuStart.setPosition(81, 41)
+    })
+    miniMenu.onSelectionChanged(mainMenu, function (selection, selectedIndex) {
+    	
+    })
 }
 let mainMenuStart: fancyText.TextSprite = null
+let mainMenuTitle2: fancyText.TextSprite = null
+let mainMenuTitle: fancyText.TextSprite = null
 let mainMenu: Sprite = null
 Main_Menu()
