@@ -3,7 +3,8 @@
     "description": "",
     "dependencies": {
         "device": "*",
-        "sprite-scaling": "*"
+        "sprite-scaling": "*",
+        "pxt-scaling": "github:jwunderl/pxt-scaling#v0.1.2"
     },
     "files": [
         "main.blocks",

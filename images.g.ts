@@ -4,22 +4,22 @@ namespace myImages {
     helpers._registerFactory("image", function(name: string) {
         switch(helpers.stringTrim(name)) {
             case "image1":
-            case "myImage":return img`
+            case "goblin_Normal":return img`
 . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . 
-. . . . . . . 3 3 3 . . . . . . 
-. . . . . . 3 . . . . . . . . . 
-. . . . . 3 . . . . . . . . . . 
-. . . . 3 . . . . . . . . . . . 
-. . . . . 3 . . . . . . . . . . 
-. . . . . . 3 3 3 . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
+. . 7 . . . . . . . . . 7 . . . 
+. . 6 7 . 7 7 7 7 7 . 7 6 . . . 
+. . . 6 7 7 1 7 1 7 7 6 . . . . 
+. . . 7 7 1 f 7 f 1 7 7 . . . . 
+. . . . 7 7 7 7 7 7 7 . . . . . 
+e e . . . e 7 7 7 e . . . . . . 
+e e e . e e e e e e e . . . . . 
+. e d 7 7 e e e 7 7 e 7 . . . . 
+. . . d . 7 e e e 7 . 7 . . . . 
+. . . . . 7 e e e e . . . . . . 
+. . . . . e e . e e . . . . . . 
+. . . . . e . . . 7 . . . . . . 
+. . . . . 7 . . . 7 . . . . . . 
 . . . . . . . . . . . . . . . . 
 `;
         }
@@ -36,7 +36,7 @@ namespace myImages {
     helpers._registerFactory("song", function(name: string) {
         switch(helpers.stringTrim(name)) {
             case "song1":
-            case "mySong":return hex`0078000408020100001c00010a006400f4016400000400000000000000000000000000050000040600040008000127`;
+            case "mySong":return hex`00780004080200`;
         }
         return null;
     })
