@@ -106,21 +106,11 @@ function Main_Menu () {
     timer.after(2000, function () {
         mainMenuStart = fancyText.create("Start", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
         mainMenuStart.setPosition(81, 41)
-        timer.after(500, function () {
-            mainMenuSettings = fancyText.create("Settings", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
-            mainMenuSettings.setPosition(81, 65)
-            timer.after(500, function () {
-                mainMenuCredits = fancyText.create("Credits", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
-                mainMenuCredits.setPosition(81, 89)
-            })
-        })
     })
     miniMenu.onSelectionChanged(mainMenu, function (selection, selectedIndex) {
     	
     })
 }
-let mainMenuCredits: fancyText.TextSprite = null
-let mainMenuSettings: fancyText.TextSprite = null
 let mainMenuStart: fancyText.TextSprite = null
 let mainMenuTitle2: fancyText.TextSprite = null
 let mainMenuTitle: fancyText.TextSprite = null
