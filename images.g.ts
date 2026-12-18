@@ -3,25 +3,7 @@ namespace myImages {
 
     helpers._registerFactory("image", function(name: string) {
         switch(helpers.stringTrim(name)) {
-            case "image1":
-            case "myImage":return img`
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . 3 3 3 . . . . . . 
-. . . . . . 3 . . . . . . . . . 
-. . . . . 3 . . . . . . . . . . 
-. . . . 3 . . . . . . . . . . . 
-. . . . . 3 . . . . . . . . . . 
-. . . . . . 3 3 3 . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-`;
+
         }
         return null;
     })
@@ -35,8 +17,7 @@ namespace myImages {
 
     helpers._registerFactory("song", function(name: string) {
         switch(helpers.stringTrim(name)) {
-            case "song1":
-            case "mySong":return hex`00780004080200`;
+
         }
         return null;
     })
