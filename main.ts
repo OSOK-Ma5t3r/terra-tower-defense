@@ -113,8 +113,6 @@ function Main_Menu () {
         })
     })
 }
-let mainMenuCredits: fancyText.TextSprite = null
-let mainMenuSettings: fancyText.TextSprite = null
 let mainMenuStart: fancyText.TextSprite = null
 let mainMenuTitle2: fancyText.TextSprite = null
 let mainMenuTitle: fancyText.TextSprite = null
