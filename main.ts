@@ -85,33 +85,63 @@ function Main_Menu () {
     fancyText.setAnimationSound(mainMenuTitle, music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear))
     fancyText.animateAtSpeed(mainMenuTitle2, fancyText.TextSpeed.Normal, fancyText.AnimationPlayMode.InBackground)
     fancyText.setAnimationSound(mainMenuTitle2, music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear))
-    timer.after(1750, function () {
+    timer.after(1800, function () {
+        music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
         mainMenuStart = fancyText.create("Start", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
         mainMenuStart.setPosition(81, 41)
-        timer.after(250, function () {
+        timer.after(400, function () {
+            music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
             mainMenuSettings = fancyText.create("Settings", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
             mainMenuSettings.setPosition(81, 65)
-            timer.after(250, function () {
+            timer.after(400, function () {
+                music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
                 mainMenuCredits = fancyText.create("Credits", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
                 mainMenuCredits.setPosition(81, 89)
                 miniMenu.onSelectionChanged(mainMenu, function (selection, selectedIndex) {
                     if (selectedIndex == 0) {
+                        music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
                         fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 6))
                         fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 7))
                         fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 7))
+                        timer.background(function () {
+                            browserEvents.Enter.pauseUntil(browserEvents.KeyEvent.Pressed)
+                            music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
+                            fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 1))
+                            fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 7))
+                            fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 7))
+                        })
                     } else if (selectedIndex == 1) {
+                        music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
                         fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 7))
                         fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 6))
                         fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 7))
+                        timer.background(function () {
+                            browserEvents.Enter.pauseUntil(browserEvents.KeyEvent.Pressed)
+                            music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
+                            fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 7))
+                            fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 1))
+                            fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 7))
+                        })
                     } else if (selectedIndex == 2) {
+                        music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
                         fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 7))
                         fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 7))
                         fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 6))
+                        timer.background(function () {
+                            browserEvents.Enter.pauseUntil(browserEvents.KeyEvent.Pressed)
+                            music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
+                            fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 7))
+                            fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 7))
+                            fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 1))
+                        })
                     }
                 })
             })
         })
     })
+}
+function Main_Menu_Start () {
+	
 }
 let mainMenuCredits: fancyText.TextSprite = null
 let mainMenuSettings: fancyText.TextSprite = null
