@@ -189,7 +189,8 @@ function Main_Menu_Settings () {
     scene.setBackgroundColor(15)
     mainMenuSettings_ = miniMenu.createMenu(
     miniMenu.createMenuItem(""),
-    miniMenu.createMenuItem("")
+    miniMenu.createMenuItem(""),
+    miniMenu.createMenuItem("jew")
     )
     mainMenuSettings_.setPosition(14, 40)
     miniMenu.setDimensions(mainMenuSettings_, 1, 1)
@@ -214,7 +215,7 @@ function Main_Menu_Settings () {
     miniMenu.setStyleProperty(mainMenuSettings_, miniMenu.StyleKind.All, miniMenu.StyleProperty.Background, scene.backgroundColor())
 }
 function Main_Menu_Start () {
-    scene.setBackgroundColor(0)
+    scene.setBackgroundColor(1)
     scene.setBackgroundImage(assets.image`menu_start_background`)
     mainMenuStart_ = miniMenu.createMenu(
     miniMenu.createMenuItem(""),
