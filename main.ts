@@ -116,7 +116,7 @@ function Main_Menu () {
     fancyText.animateAtSpeed(mainMenuTitle2, fancyText.TextSpeed.Fast, fancyText.AnimationPlayMode.InBackground)
     fancyText.setAnimationSound(mainMenuTitle2, music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear))
     timer.after(1600, function () {
-        music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
+        music.play(pianoRoll.createSong(hex`00780004080300`), music.PlaybackMode.InBackground)
         mainMenuStart = fancyText.create("Start", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
         mainMenuStart.setPosition(81, 41)
         timer.after(250, function () {
