@@ -215,7 +215,7 @@ function Main_Menu_Settings () {
     miniMenu.setStyleProperty(mainMenuSettings_, miniMenu.StyleKind.All, miniMenu.StyleProperty.Background, scene.backgroundColor())
 }
 function Main_Menu_Start () {
-    scene.setBackgroundColor(1)
+    scene.setBackgroundColor(0)
     scene.setBackgroundImage(assets.image`menu_start_background`)
     mainMenuStart_ = miniMenu.createMenu(
     miniMenu.createMenuItem(""),
@@ -242,22 +242,7 @@ function Main_Menu_Start () {
         . . . . . . . . . . . . . . . 
         `)
     miniMenu.setStyleProperty(mainMenuStart_, miniMenu.StyleKind.All, miniMenu.StyleProperty.Background, scene.backgroundColor())
-    startMenuResume = fancyText.create("Resume", 0, 14, fancyText.rounded_small)
-    startMenuResume.setPosition(29, 40)
-    startMenuStartNew = fancyText.create("Start New", 0, 14, fancyText.rounded_small)
-    startMenuStartNew.setPosition(41, 20)
-    miniMenu.onSelectionChanged(mainMenuStart_, function (selection, selectedIndex) {
-        if (selectedIndex == 0) {
-            fancyText.setColor(startMenuResume, 14)
-            fancyText.setColor(startMenuStartNew, 7)
-        } else if (selectedIndex == 1) {
-            fancyText.setColor(startMenuResume, 7)
-            fancyText.setColor(startMenuStartNew, 14)
-        }
-    })
 }
-let startMenuStartNew: fancyText.TextSprite = null
-let startMenuResume: fancyText.TextSprite = null
 let mainMenuStart_: Sprite = null
 let mainMenuSettings_: Sprite = null
 let mainMenuCredits: fancyText.TextSprite = null
