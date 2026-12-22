@@ -137,11 +137,7 @@ function Main_Menu () {
                         timer.background(function () {
                             browserEvents.Enter.pauseUntil(browserEvents.KeyEvent.Pressed)
                             music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
-                            fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 1))
-                            fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 7))
-                            fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 7))
                             miniMenu.setButtonEventsEnabled(mainMenu_, false)
-                            pause(200)
                             miniMenu.close(mainMenu_)
                             sprites.destroy(mainMenuStart)
                             sprites.destroy(mainMenuSettings)
@@ -158,11 +154,7 @@ function Main_Menu () {
                         timer.background(function () {
                             browserEvents.Enter.pauseUntil(browserEvents.KeyEvent.Pressed)
                             music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
-                            fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 7))
-                            fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 1))
-                            fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 7))
                             miniMenu.setButtonEventsEnabled(mainMenu_, false)
-                            pause(200)
                             miniMenu.close(mainMenu_)
                             sprites.destroy(mainMenuStart)
                             sprites.destroy(mainMenuSettings)
@@ -179,11 +171,7 @@ function Main_Menu () {
                         timer.background(function () {
                             browserEvents.Enter.pauseUntil(browserEvents.KeyEvent.Pressed)
                             music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
-                            fancyText.setColor(mainMenuStart, fancyText.twoToneColor(14, 7))
-                            fancyText.setColor(mainMenuSettings, fancyText.twoToneColor(14, 7))
-                            fancyText.setColor(mainMenuCredits, fancyText.twoToneColor(14, 1))
                             miniMenu.setButtonEventsEnabled(mainMenu_, false)
-                            pause(200)
                             miniMenu.close(mainMenu_)
                             sprites.destroy(mainMenuStart)
                             sprites.destroy(mainMenuSettings)
@@ -255,7 +243,22 @@ function Main_Menu_Start () {
         . . . . . . . . . . . . . . . 
         `)
     miniMenu.setStyleProperty(mainMenuStart_, miniMenu.StyleKind.All, miniMenu.StyleProperty.Background, scene.backgroundColor())
+    startMenuResume = fancyText.create("Resume", 0, 14, fancyText.rounded_small)
+    startMenuResume.setPosition(29, 40)
+    startMenuStartNew = fancyText.create("Start New", 0, 14, fancyText.rounded_small)
+    startMenuStartNew.setPosition(41, 20)
+    miniMenu.onSelectionChanged(mainMenuStart_, function (selection, selectedIndex) {
+        if (selectedIndex == 0) {
+            fancyText.setColor(startMenuResume, 14)
+            fancyText.setColor(startMenuStartNew, 7)
+        } else if (selectedIndex == 1) {
+            fancyText.setColor(startMenuResume, 7)
+            fancyText.setColor(startMenuStartNew, 14)
+        }
+    })
 }
+let startMenuStartNew: fancyText.TextSprite = null
+let startMenuResume: fancyText.TextSprite = null
 let mainMenuStart_: Sprite = null
 let mainMenuSettings_: Sprite = null
 let mainMenuCredits: fancyText.TextSprite = null
