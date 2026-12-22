@@ -1,6 +1,5 @@
 function Main_Menu_Credits () {
-    scene.setBackgroundColor(0)
-    scene.setBackgroundImage(assets.image`menu_credits_background`)
+    scene.setBackgroundColor(15)
     mainMenuCredits_ = miniMenu.createMenu(
     miniMenu.createMenuItem(""),
     miniMenu.createMenuItem(""),
@@ -199,8 +198,7 @@ function Main_Menu () {
     })
 }
 function Main_Menu_Settings () {
-    scene.setBackgroundColor(0)
-    scene.setBackgroundImage(assets.image`menu_settings_background`)
+    scene.setBackgroundColor(15)
     mainMenuSettings_ = miniMenu.createMenu(
     miniMenu.createMenuItem(""),
     miniMenu.createMenuItem("")
