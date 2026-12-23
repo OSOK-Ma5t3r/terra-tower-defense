@@ -371,7 +371,7 @@ function Main_Menu () {
     fancyText.animateAtSpeed(mainMenuTitle2, fancyText.TextSpeed.Fast, fancyText.AnimationPlayMode.InBackground)
     fancyText.setAnimationSound(mainMenuTitle2, music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear))
     timer.after(1600, function () {
-        music.play(pianoRoll.createSong(hex`00780004080200`), music.PlaybackMode.InBackground)
+        music.play(pianoRoll.createSong(hex`0078000408020200001c00010a006400f4016400000400000000000000000000000000050000070c0000000400010804000800010801001c00020a006400f4016400000400000000000000000000000000000000070c0008000c0001080c0010000108`), music.PlaybackMode.InBackground)
         mainMenuStart = fancyText.create("Start", 0, fancyText.twoToneColor(14, 7), fancyText.outline_two_tone_12)
         mainMenuStart.setPosition(81, 41)
         timer.after(250, function () {
@@ -497,3 +497,8 @@ let controls_2: fancyText.TextSprite = null
 let controls_1: fancyText.TextSprite = null
 let control_0: fancyText.TextSprite = null
 Main_Menu()
+game.onUpdate(function () {
+    music.play(pianoRoll.createSong(assets.song`song3`), music.PlaybackMode.UntilDone)
+    music.play(pianoRoll.createSong(assets.song`song0`), music.PlaybackMode.UntilDone)
+    music.play(pianoRoll.createSong(assets.song`song2`), music.PlaybackMode.UntilDone)
+})
